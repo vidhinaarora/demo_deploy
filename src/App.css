@@ -1,0 +1,122 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  color: #243047;
+  background: #f3f6fc;
+}
+
+#root {
+  min-height: 100vh;
+  display: grid;
+  place-items: start center;
+  padding: 64px 20px;
+}
+
+main {
+  width: min(100%, 560px);
+  padding: 36px;
+  background: white;
+  border: 1px solid #e1e7f0;
+  border-radius: 20px;
+  box-shadow: 0 12px 36px #24304712;
+}
+
+h1 {
+  margin: 0 0 8px;
+  color: #3157c8;
+  font-size: 2rem;
+}
+
+p {
+  color: #65718a;
+  line-height: 1.5;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+  margin: 24px 0;
+}
+
+form input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px 14px;
+  border: 1px solid #cdd5e3;
+  border-radius: 10px;
+  font: inherit;
+}
+
+button {
+  padding: 11px 15px;
+  border: 0;
+  border-radius: 10px;
+  color: white;
+  background: #3157c8;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #2445a7;
+}
+
+ul {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px;
+  border: 1px solid #e1e7f0;
+  border-radius: 10px;
+}
+
+li label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  overflow-wrap: anywhere;
+}
+
+li input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #3157c8;
+}
+
+li button {
+  background: #eef1f7;
+  color: #46516a;
+}
+
+li button:hover {
+  background: #e0e5ef;
+}
+
+@media (max-width: 480px) {
+  #root {
+    padding: 24px 14px;
+  }
+
+  main {
+    padding: 24px 18px;
+  }
+
+  form {
+    flex-direction: column;
+  }
+}
